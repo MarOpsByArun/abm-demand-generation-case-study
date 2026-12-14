@@ -4,7 +4,7 @@
 
 **Arun Mohan | Marketing Analytics Manager, Market Logic Software**
 
-**Campaign period:** Q1 through the first half of Q2, approximately four and a half months. Campaign year not specified.
+**Campaign period:** Q1 through the first half of Q2, approximately four and a half months.
 
 **Regions:** EMEA and APAC, aligned with the territories covered by the Sales and BDR teams.
 
